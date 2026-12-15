@@ -1,1 +1,0 @@
-import{c as t,a as c}from"./CTA8VmUa.js";import{E as i,F as p,f as m}from"./D0JuF5Ge.js";import{B as f}from"./BaUjkM2q.js";function l(n,r,...a){var o=new f(n);i(()=>{const e=r()??null;o.ensure(e,e&&(s=>e(s,...a)))},p)}function E(n,r){var a=t(),o=m(a);l(o,()=>r.children),c(n,a)}export{E as L};
