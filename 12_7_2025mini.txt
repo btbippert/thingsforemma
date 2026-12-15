@@ -1,5 +1,0 @@
- NAME
- IPAS
-ECART
-TERSE
-ART  
