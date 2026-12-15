@@ -43,13 +43,13 @@
         if (response2.ok) {
             fileContent = await response2.text();
             let fileContentAcross = fileContent.substring(0, fileContent.indexOf('*'));
-            let fileContentDown = fileContent.substring(fileContent.indexOf('*') + 3);
+            let fileContentDown = fileContent.substring(fileContent.indexOf('*') + 2);
             while (fileContentAcross.length > 0) {
-                crosswordCluesAcross.push(fileContentAcross.substring(0, fileContentAcross.indexOf('\r')));
+                crosswordCluesAcross.push(fileContentAcross.substring(0, fileContentAcross.indexOf('\n')));
                 fileContentAcross = fileContentAcross.substring(fileContentAcross.indexOf('\n') + 1);
             }
             while (fileContentDown.length > 0) {
-                crosswordCluesDown.push(fileContentDown.substring(0, fileContentDown.indexOf('\r')));
+                crosswordCluesDown.push(fileContentDown.substring(0, fileContentDown.indexOf('\n')));
                 fileContentDown = fileContentDown.substring(fileContentDown.indexOf('\n') + 1);
             }
 
@@ -58,7 +58,7 @@
         }
         _callback();
     }
-
+console.log(crosswordCluesAcross);
     let a = [];
     let d = [];
 
