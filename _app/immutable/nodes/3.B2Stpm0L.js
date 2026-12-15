@@ -1,1 +1,0 @@
-import{f as s,a}from"../chunks/CTA8VmUa.js";import"../chunks/zS2Ksyra.js";import{n as e}from"../chunks/D0JuF5Ge.js";var t=s('<link rel="stylesheet" href="/shared.css"/> <h1>things for emma</h1> <ul><li><a href="/crossword">crosswords</a></li></ul>',1);function h(r){var o=t();e(4),a(r,o)}export{h as component};
