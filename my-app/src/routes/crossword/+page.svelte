@@ -1,6 +1,4 @@
-<link rel="stylesheet" href="/shared.css" />
-
-
+<link rel="stylesheet" href="{base}/shared.css" />
 
 <h1>crosswords for emma</h1>
 
@@ -12,7 +10,7 @@
 
 <script>
     import { onMount } from 'svelte';
-
+import { base } from '$app/paths';
 
 	onMount(() => {
 		if (document.getElementById("full-container-id")) {

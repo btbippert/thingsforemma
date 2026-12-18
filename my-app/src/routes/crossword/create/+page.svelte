@@ -1,7 +1,9 @@
-<link rel="stylesheet" href="/shared.css" />
+
+<link rel="stylesheet" href="{base}/shared.css" />
 
 <script>
-    import { onMount } from "svelte";
+      import { base } from '$app/paths';
+  import { onMount } from "svelte";
 
     var cols = 0;
     var rows = 0;

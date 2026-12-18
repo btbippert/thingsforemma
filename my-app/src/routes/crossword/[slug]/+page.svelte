@@ -1,8 +1,9 @@
-<link rel="stylesheet" href="/shared.css" />
+<link rel="stylesheet" href="{base}/shared.css" />
 
 <script>
     import { page } from "$app/state";
     import { onMount } from "svelte";
+    import { base } from '$app/paths';
 
     let slug = page.url.toString().substring(page.url.toString().lastIndexOf('/') + 1);
 
