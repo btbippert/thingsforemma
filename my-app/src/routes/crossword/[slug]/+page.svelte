@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/shared.css" />
+<link rel="stylesheet" href="/thingsforemma/shared.css" />
 
 <script>
     import { page } from "$app/state";
@@ -19,7 +19,7 @@
 
 
     async function loadFile(_callback) {
-        const response = await fetch('/' + slug + '.txt');
+        const response = await fetch('/thingsforemma/' + slug + '.txt');
         if (response.ok) {
             fileContent = await response.text();
             for (let i = 0; i < fileContent.length; i++) {
@@ -39,7 +39,7 @@
              fileContent = 'Error loading file';
         }
 
-        const response2 = await fetch('/' + slug + 'Clues.txt');
+        const response2 = await fetch('/thingsforemma/' + slug + 'Clues.txt');
         if (response2.ok) {
             fileContent = await response2.text();
             let fileContentAcross = fileContent.substring(0, fileContent.indexOf('*'));
@@ -58,7 +58,7 @@
         }
         _callback();
     }
-console.log(crosswordCluesAcross);
+
     let a = [];
     let d = [];
 

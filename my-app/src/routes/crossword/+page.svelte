@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/shared.css" />
+<link rel="stylesheet" href="/thingsforemma/shared.css" />
 
 
 
@@ -6,7 +6,7 @@
 
 <ul>
 	{#each data.summaries as { slug, title }}
-		<li><a href="/crossword/{slug}">{title}</a></li>
+		<li><a href="crossword/{slug}">{title}</a></li>
 	{/each}
 </ul>
 
