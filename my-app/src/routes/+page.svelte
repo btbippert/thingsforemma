@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/thingsforemma/shared.css" />
+<link rel="stylesheet" href="shared.css" />
 
 
 
