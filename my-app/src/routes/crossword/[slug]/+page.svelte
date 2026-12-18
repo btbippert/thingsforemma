@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="shared.css" />
+<link rel="stylesheet" href="/shared.css" />
 
 <script>
     import { page } from "$app/state";
